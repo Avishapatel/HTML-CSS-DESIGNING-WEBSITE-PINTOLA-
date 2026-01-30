@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="header.css">
+<link rel="stylesheet" href="footer.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/fontawesome.min.css" integrity="sha512-M5Kq4YVQrjg5c2wsZSn27Dkfm/2ALfxmun0vUE3mPiJyK53hQBHYCVAtvMYEC7ZXmYLg8DVG4tF8gD27WmDbsg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="allscreendelay.css">
+</head>
+<style>
+    .recipes{
+        margin-top:50px ;
+        margin-left: 50px;
+        margin-right: 50px;
+        display: grid;
+        grid-template-columns: auto auto;
+        grid-template-rows: auto auto auto auto auto;
+        gap: 20px;
+
+       
+        
+    }
+    
+    .recipes_card{
+        border: 0px solid white;
+        border-radius: 5px;
+        box-shadow:0 0 5px gray;
+
+    }
+    .recipes_card img{
+        height: 250px;
+        width: 100%;
+        object-fit: cover;
+
+    }
+    .recipes_card a{
+        
+        text-decoration: none;
+        color: black;
+    }
+    .recipes_card a:hover{
+        color: #F06E27;
+    }
+    .recipes_card p {
+        font-size: 20px;
+        margin-top: 20px;
+        margin-left: 20px;
+    }
+    .recipes_card button{
+        margin-top: 5px;
+        margin-left: 20px;
+        margin-bottom: 20px;
+        background-color: white;
+        color: black;
+        border: 1px solid #F06E27;
+        width: 120px;
+        height: 35px;
+        font-size: 15px;
+    }
+    .recipes_card button:hover{
+        background-color: #F06E27;
+        color: white;
+    }
+    .recipes_card div{
+        margin-top: 20px;
+        margin-left: 20px;
+        font-size: 11px;
+    }
+
+</style>
+<body>
+     <navbar>
+        <div class="main">
+            <img class="logo" src="https://pintola.in/cdn/shop/files/Pintola_Logo_PNG_400x.png?v=1655118347">
+            <ul>
+                <li><a href="store.html">Store</a></li>
+                <li><a href="about_us.html">About Us</a></li>
+                <li><a href="why_pintola.html">Why Pintola?</a></li>
+                <li><a href="recipes.html">Recipes</a></li>
+                <li><a href="contact_us.html">Contact Us</a></li>
+                <li><a href="track.html">Track Your Order</a></li>
+            </ul>
+            <ul style="margin-left: 150px;">
+                <li style="margin-left: 10px;"><a href="user.html"><i class="fa-solid fa-user"></i></a></li>
+                <li style="margin-left: 10px;"><a href="search.html"><i class="fa-solid fa-magnifying-glass"></i></a></li>
+                <li style="margin-left: 10px;"><a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a></li>
+            </ul>
+        </div>
+    </navbar>
+
+    <hr class="header_hr">
+    <!-- <div class="screendelay"> -->
+    <center style="font-size: 27px; margin-top: 30px; margin-bottom: 5px;">Healthy & Delicious Recipes</center>
+    <hr style="width: 70px; height: 2px; margin: 2px auto; background-color: black; color: black;">
+    
+    <div class="recipes">
+        <div class="recipes_card">
+            <a href="r.html"><img src="https://pintola.in/cdn/shop/articles/Recipe_Image-2_1200x.jpg?v=1732101724"></a><br>
+            <p><a href="r.html">Oats and Cashew Butter Modak</a><br></p>  
+            <div>1 min read</div><br>
+            <button>Read More</button>
+        </div>
+        <div class="recipes_card">
+            <a href="r.html"><img src="https://pintola.in/cdn/shop/articles/P5_1200x.png?v=1729843318"></a><br>
+            <p><a href="r.html">Dark Chocolate Peanut Butter Burfi</a><br></p>  
+            <div>1 min read</div><br>
+            <button>Read More</button>
+        </div>
+        <div class="recipes_card">
+            <a href="r.html"><img src="https://pintola.in/cdn/shop/articles/Recipe_Image-9_1200x.jpg?v=1732101911"></a><br>
+            <p><a href="r.html">Coconut Jaggery Pitha</a><br></p>  
+            <div>1 min read</div><br>
+            <button>Read More</button>
+        </div>
+        <div class="recipes_card">
+            <a href="r.html"><img src="https://pintola.in/cdn/shop/articles/Recipe_Image-8_1200x.jpg?v=1732101888"></a><br>
+            <p><a href="r.html">Peanut Butter Jaggery Sandesh</a><br></p>  
+            <div>1 min read</div><br>
+            <button>Read More</button>
+        </div>
+        <div class="recipes_card">
+            <a href="r.html"><img src="https://pintola.in/cdn/shop/articles/Recipe_Image-7_1200x.jpg?v=1732101865"></a><br>
+            <p><a href="r.html">Almond Butter Badam Pak</a><br></p>  
+            <div>1 min read</div><br>
+            <button>Read More</button>
+        </div>
+        <div class="recipes_card">
+            <a href="r.html"><img src="https://pintola.in/cdn/shop/articles/Recipe_Image-6_1200x.jpg?v=1732101845"></a><br>
+            <p><a href="r.html">Dark Chocolate Peanut Butter Truffles</a><br></p>  
+            <div>1 min read</div><br>
+            <button>Read More</button>
+        </div>
+        <div class="recipes_card">
+            <a href="r.html"><img src="https://pintola.in/cdn/shop/articles/Recipe_Image-5_1200x.jpg?v=1732101822"></a><br>
+            <p><a href="r.html"></a>Oats Apple Halwa<br></p>  
+            <div>1 min read</div><br>
+            <button>Read More</button>
+        </div>
+        <div class="recipes_card">
+            <a href="r.html"><img src="https://pintola.in/cdn/shop/articles/Recipe_Image-4_1200x.jpg?v=1732101798"></a><br>
+            <p><a href="r.html">Almond Butter Coconut Laddoos</a><br></p>  
+            <div>1 min read</div><br>
+            <button>Read More</button>
+        </div>
+        <div class="recipes_card">
+            <a href="r.html"><img src="https://pintola.in/cdn/shop/articles/Recipe_Image-3_1200x.jpg?v=1732101778"></a><br>
+            <p><a href="r.html">Cashew Butter Fruit and Nut Balls</a><br></p>  
+            <div>1 min read</div><br>
+            <button>Read More</button>
+        </div>
+    </div>
+    
+    <hr class="footer_hr">
+     <footer class="footer_main">
+        <div class="f1">
+            <img class="logo" src="https://pintola.in/cdn/shop/files/Pintola_Logo_PNG_400x.png?v=1655118347">
+            <p>Follow us :</p>
+            <ul>
+                <li><a href="a.html"><i class="fa-brands fa-facebook"></i></a></li>
+                <li><a href="a.html"><i class="fa-brands fa-instagram"></i></a></li>
+                <li><a href="a.html"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                <li><a href="a.html"><i class="fa-brands fa-youtube"></i></a></li>
+                <li><a href="a.html"><i class="fa-brands fa-twitter"></i></a></li>
+            </ul>
+        </div>
+        <div class="f2">
+            <b><p>Shop</p></b>
+            <ul>
+            <li><a href="a.html">All Products</a></li>
+            <li><a href="a.html">Natural Peanut Butter</a></li>
+            <li><a href="a.html">premium Nut Butters</a></li>
+            <li><a href="a.html">High Protein & Performance <br>Butter</a></li>
+            <li><a href="a.html">Certified Organic Products</a></li>
+            <li><a href="a.html">Nuts & Seeds</a></li>
+            <li><a href="a.html">Rice Cakes</a></li>
+            <li><a href="a.html">High Protein Breakfast Cereals</a></li>
+            </ul>
+        </div>
+        <div class="f2">
+            <b><p>Pintola</p></b>
+            <ul>
+            <li><a href="a.html">About Us</a></li>
+            <li><a href="a.html">Recipes</a></li>
+            <li><a href="a.html">Why Pintola?</a></li>
+            <li><a href="a.html">Privacy Policy</a></li>
+            <li><a href="a.html">Terms Of Service</a></li>
+            <li><a href="a.html">FAQs</a></li>
+            <li><a href="a.html">Refund & Cancellation Policy</a></li>
+            <li><a href="a.html">Shipping Policy</a></li>
+            <li><a href="a.html">Return Order</a></li>
+            </ul>
+        </div>
+        <div class="f3">
+            <p><b>Stay in the Loop</b></p>
+            
+                <input type="email" placeholder="Email"><br>
+                <button><center>Sign Up</center></button>
+            
+
+        </div>
+        <div class="f3">
+            <p><b>Download Product<br>Catalogue</b></b></p>
+           
+                <button><center>Download</center></button>
+
+        </div>
+    </footer>
+</div>
+</body>
+</html>

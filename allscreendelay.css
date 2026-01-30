@@ -1,0 +1,15 @@
+.screendelay{
+     opacity: 0;
+        animation: showrecipes 1s ease forwards;
+        animation-delay: 0.8s;
+}
+@keyframes showrecipes{
+        from{
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        to{
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
